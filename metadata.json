@@ -1,0 +1,6 @@
+{
+  "name": "For Isabel — A Love Letter",
+  "description": "An intimate, luxury interactive digital love letter and curated memory gallery dedicated to Isabel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
